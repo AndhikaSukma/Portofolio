@@ -1,0 +1,436 @@
+/* Import Google Fonts Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* Variabel CSS untuk kemudahan Dark Mode */
+:root {
+    --primary-color: #3b49df; /* Biru utama */
+    --secondary-color: #4f46e5; /* Biru hover/sekunder */
+    --text-color: #2c3e50;
+    --background-color: #f9fafb;
+    --container-bg: white;
+    --nav-bg: #1f2937;
+    --nav-text: #e2e8f0;
+}
+
+/* --- Dark Mode Styles --- */
+.dark-mode {
+    --text-color: #e2e8f0;
+    --background-color: #1a1a2e;
+    --container-bg: #2c2c4b;
+    --nav-bg: #0f0f1b;
+    color: var(--text-color);
+}
+
+.dark-mode body {
+    background: var(--background-color);
+    color: var(--text-color);
+}
+
+.dark-mode .container {
+    background: var(--container-bg);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.dark-mode h2 {
+    color: var(--text-color);
+    border-bottom-color: var(--primary-color);
+}
+
+.dark-mode nav {
+    background: var(--nav-bg);
+}
+
+.dark-mode nav ul li a {
+    color: var(--nav-text);
+}
+
+.dark-mode footer {
+    background: var(--nav-bg);
+    border-top-color: #4b5563;
+}
+
+.dark-mode .project-card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Aspirasi Karir Dark Mode FIX */
+.dark-mode .aspirasi-point {
+    background-color: #3a3a5e; 
+    border-left-color: var(--primary-color);
+}
+
+.dark-mode .aspirasi-point p, 
+.dark-mode .aspirasi-point li {
+    color: #e2e8f0; 
+}
+
+.dark-mode #contact-form input,
+.dark-mode #contact-form textarea {
+    background: #444;
+    border-color: #666;
+    color: var(--text-color);
+}
+/* --- End Dark Mode Styles --- */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    transition: background-color 0.5s, color 0.5s; 
+}
+
+header {
+    background-image: url(background/header-bg.jpg);
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat; 
+    color: white;              
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.4); 
+    position: relative; 
+}
+
+/* Profile Avatar Styling */
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+/* Tombol Theme Toggle */
+#theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background 0.3s;
+}
+
+#theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-weight: 700;
+    font-size: 2.8rem;
+    letter-spacing: 1px;
+}
+
+/* Navigasi */
+nav {
+    background: var(--nav-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    display: block;
+    padding: 16px 15px;
+    text-decoration: none;
+    color: var(--nav-text);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    border-radius: 6px;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    background-color: var(--secondary-color);
+    color: white;
+    outline: none;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--container-bg);
+    padding: 30px 40px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    border-radius: 12px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #1e293b;
+}
+
+/* Skill Bars Styling */
+.skill-bar-item {
+    margin-bottom: 25px;
+}
+
+.skill-bar-item p {
+    margin: 5px 0 10px 0;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.skill-bar-item p .percent {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.bar-container {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+}
+
+.skill-bar {
+    background-color: var(--primary-color);
+    height: 100%;
+    width: 0; 
+    transition: width 1s ease-out; 
+    border-radius: 10px;
+}
+
+
+/* Proyek: Card Design */
+.project-card {
+    border-left: none; 
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    background: var(--container-bg); 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.project-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+}
+
+/* Styling Tags (Badges) */
+.project-tags {
+    margin-top: 15px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e0e7ff; 
+    color: var(--primary-color);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-right: 8px;
+    margin-bottom: 5px;
+}
+
+/* Bagian Aspirasi Karir */
+.aspirasi-point {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f0f4ff; 
+    border-left: 5px solid var(--primary-color);
+    border-radius: 6px;
+}
+
+.aspirasi-point h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    color: var(--primary-color); 
+}
+
+.aspirasi-point ul {
+    list-style: none;
+    padding: 0;
+}
+
+.aspirasi-point ul li {
+    margin-bottom: 12px;
+    font-weight: 500;
+    display: flex; 
+    align-items: flex-start;
+}
+
+.aspirasi-point ul li i {
+    margin-right: 10px;
+    color: var(--primary-color);
+    font-size: 1.1rem; 
+    line-height: 1.6; 
+}
+
+
+/* Kontak dan Link */
+p a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+p a:hover,
+p a:focus {
+    color: var(--secondary-color);
+    text-decoration: underline;
+    outline: none;
+}
+
+/* Formulir Kontak */
+#contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    transition: border-color 0.3s;
+    background: white;
+}
+
+#contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#contact-form button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: var(--secondary-color);
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px 20px;
+    background: var(--nav-bg);
+    color: #cbd5e1;
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-top: 60px;
+    border-top: 1px solid #4b5563;
+}
+
+/* Back to Top Button */
+#back-to-top {
+    display: none; 
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+#back-to-top:hover {
+    background-color: var(--secondary-color);
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap; /* Izinkan wrap agar menu tidak terlalu panjang */
+        padding: 10px 0;
+    }
+    nav ul li {
+        margin: 5px 10px;
+    }
+    .container {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+    header p {
+        font-size: 1rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    .project-title {
+        font-size: 1.1rem;
+    }
+    #theme-toggle {
+        top: 10px;
+        right: 10px;
+        padding: 8px;
+        font-size: 1rem;
+    }
+}

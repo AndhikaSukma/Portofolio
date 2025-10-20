@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Mahasiswa - Andhika Sukma Jiwatama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <button id="theme-toggle" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i> 
+    </button>
+    <h1>Andhika Sukma Jiwatama</h1>
+    <p>Mahasiswa Informatika - UNSIKA</p>
+    <p class="tagline">Pengembang Web yang memiliki Aspirasi kuat menjadi Game Developer.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">Tentang Saya</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#aspirations">Aspirasi</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah mahasiswa Informatika di Universitas Singaperbangsa Karawag. Saya tertarik pada bidang Game developer. Saat ini saya sedang fokus mempelajari pemrograman web.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skill</h2>
+        <div class="skill-bar-item" data-level="60">
+            <p>HTML & CSS</p>
+            <div class="bar-container"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-bar-item" data-level="20">
+            <p>JavaScript</p>
+            <div class="bar-container"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-bar-item" data-level="45">
+            <p>Python & C++</p>
+            <div class="bar-container"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-bar-item" data-level="50">
+            <p>PHP & MySQL</p>
+            <div class="bar-container"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-bar-item" data-level="5">
+            <p>C# (Awal Pembelajaran Game Dev)</p>
+            <div class="bar-container"><div class="skill-bar"></div></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Proyek</h2>
+        <div class="project project-card">
+            <div class="project-title">Sistem Informasi Perpustakaan</div>
+            <p>Proyek tugas kuliah menggunakan PHP dan MySQL untuk membuat sistem pengelolaan perpustakaan. Menekankan kemampuan Logika Sistem dan Struktur Database.</p>
+            <div class="project-tags">
+                <span class="tag">C++</span>
+                <span class="tag">MySQL</span>
+            </div>
+        </div>
+        <div class="project project-card">
+            <div class="project-title">Analisis Data Penjualan</div>
+            <p>Analisis dataset penjualan menggunakan Python dan visualisasi data dengan Matplotlib. Menunjukkan keahlian dalam Problem Solving dan Algoritma.</p>
+            <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Data Analysis</span>
+                <span class="tag">Matplotlib</span>
+            </div>
+        </div>
+    </section>
+    
+    <section id="aspirations">
+        <h2>Aspirasi Karir & Rencana Belajar 🚀</h2>
+        <p>Ketertarikan utama saya adalah menjadi Game Developer. Saat ini, saya sedang membangun fondasi pemrograman yang kuat melalui Web Development, sambil secara aktif mempersiapkan diri untuk bidang Game Development.</p>
+        
+        <div class="aspirasi-point">
+            <h3>Fokus Pembelajaran Mendatang:</h3>
+            <ul>
+                <li><i class="fas fa-gamepad"></i> C# dan Unity Engine: Akan memulai kursus mendalam tentang C# sebagai bahasa utama dalam Unity.</li>
+                <li><i class="fas fa-brain"></i> Konsep Game Logic: Mempelajari implementasi dasar physics, pergerakan karakter, dan level design sederhana.</li>
+                <li><i class="fas fa-code-branch"></i> Design Patterns: Menguasai pola desain yang sering digunakan dalam pengembangan perangkat lunak dan game.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Pengalaman</h2>
+        <p><strong>Magang di PT. PNE INDONESIA</strong> (Juli - November 2023)</p>
+        <p>Pernah magang di PT. PNE INDONESIA saat masih SMK selama kurang lebih 3 bulan.</p>
+        
+        <p><strong>Pengurus Himpunan Mahasiswa</strong> (2024 - 2025)</p>
+        <p>Mengelola program kerja dan kegiatan organisasi mahasiswa.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Kontak</h2>
+        <p>Email: <a href="mailto:andikasukma069@gemail.com">andikasukma069@email.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/andhika-sukma-jiwatama" target="_blank">linkedin.com/in/andhika-sukma-jiwatama</a></p>
+        <p>GitHub: <a href="https://github.com/AndhikaSukma" target="_blank">github.com/AndhikaSukma</a></p>
+        
+        <form id="contact-form">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Pesan:</label>
+            <textarea id="message" name="message" required></textarea>
+            
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+</div>
+
+<button id="back-to-top" title="Kembali ke Atas"><i class="fas fa-arrow-up"></i></button>
+
+<footer>
+    &copy; 2025 Andhika Sukma Jiwatama. Semua hak cipta dilindungi.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
